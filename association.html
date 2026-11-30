@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>L’association | Bondy-Up</title>
+  <meta name="description" content="Identité juridique et mission de l’association Pour un Droit à l’Emploi à Bondy, nom d’usage Bondy-Up, RNA W931027768, SIRET 92406072600016. ">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://bondy-up.fr/association.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="L’association | Bondy-Up">
+  <meta property="og:description" content="Identité juridique et mission de l’association Pour un Droit à l’Emploi à Bondy, nom d’usage Bondy-Up, RNA W931027768, SIRET 92406072600016. ">
+  <meta property="og:url" content="https://bondy-up.fr/association.html">
+  <style>
+    :root {
+      --red: #d71920;
+      --red-dark: #9b0f14;
+      --burgundy: #7a0e14;
+      --ink: #2a2f36;
+      --muted: #667085;
+      --line: #e7e9ee;
+      --soft: #f7f8fa;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: radial-gradient(circle at top right, rgba(215,25,32,.06), transparent 34rem), linear-gradient(180deg, #fff 0%, #fbfbfc 100%);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: var(--red-dark); text-underline-offset: 3px; }
+    a:hover { color: var(--red); }
+    a:focus-visible { outline: 3px solid var(--red); outline-offset: 4px; }
+    .skip { position: absolute; top: -50px; left: 10px; background: white; z-index: 20; padding: 8px; }
+    .skip:focus { top: 10px; }
+    .shell { width: min(1060px, calc(100% - 40px)); margin: 0 auto; }
+    header { padding: 30px 0 12px; }
+    .head-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .brand img { width: 185px; max-width: 48vw; height: auto; display: block; }
+    nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    nav a { display: inline-block; padding: 9px 13px; border-radius: 9px; color: #333a44; font-weight: 700; text-decoration: none; font-size: .96rem; }
+    nav a[aria-current="page"], nav a:hover { background: #fff0f1; color: var(--red-dark); }
+    main { padding: 26px 0 54px; }
+    .hero, .content-card {
+      background: rgba(255,255,255,.94);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 18px 55px rgba(30,38,55,.08);
+    }
+    .accent { height: 7px; background: linear-gradient(90deg, var(--burgundy), var(--red)); }
+    .hero-inner, .content-inner { padding: 54px 58px 48px; }
+    .eyebrow { display: inline-block; margin-bottom: 14px; color: var(--red-dark); font-size: .84rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { max-width: 980px; margin: 0; font-size: clamp(2rem,4.2vw,3.55rem); line-height: 1.09; letter-spacing: -.03em; color: #20242a; }
+    .lead { max-width: 800px; margin: 22px 0 0; font-size: clamp(1.09rem,2vw,1.3rem); color: #474d57; }
+    h2 { font-size: 1.35rem; margin: 30px 0 10px; color: #29303b; }
+    p { margin: 0 0 16px; }
+    .mission { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 22px; margin-top: 40px; }
+    .panel { padding: 26px 28px; border-radius: 15px; background: var(--soft); border: 1px solid #eceef2; }
+    .panel h2 { margin: 0 0 10px; font-size: 1.12rem; color: var(--red-dark); }
+    .panel p:last-child { margin-bottom: 0; }
+    .status { margin-top: 32px; padding: 22px 26px; border-left: 5px solid var(--red); background: #fff7f7; border-radius: 0 12px 12px 0; }
+    .status > strong:first-child { display: block; margin-bottom: 4px; color: var(--red-dark); font-size: 1.08rem; }
+    .status p { margin-bottom: 0; }
+    .more { margin-top: 26px; font-size: .98rem; color: #505762; }
+    .partners { margin-top: 34px; padding: 28px 24px 24px; text-align: center; background: #fff; border: 1px solid var(--line); border-radius: 18px; }
+    .partners-title { margin: 0 0 16px; color: var(--muted); font-size: .82rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
+    .partners img { width: 100%; max-width: 980px; height: auto; display: block; margin: 0 auto; }
+    .facts { margin-top: 26px; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+    .fact { border: 1px solid var(--line); border-radius: 12px; padding: 15px 19px; background: var(--soft); }
+    .fact dt { font-size: .84rem; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
+    .fact dd { margin: 0; font-weight: 600; }
+    .tag { color: var(--red-dark); font-weight: 700; }
+    .list { margin: 12px 0 24px; padding-left: 24px; }
+    .list li { margin-bottom: 10px; }
+    .activities { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; margin: 22px 0; }
+    .activity { background: var(--soft); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; }
+    .activity h3 { margin: 0 0 9px; color: var(--red-dark); font-size: 1.05rem; }
+    .activity p { margin: 0; }
+    footer { padding: 30px 0 42px; color: var(--muted); font-size: .89rem; text-align: center; }
+    footer strong { color: #4c525b; }
+    footer a { color: inherit; }
+    @media (max-width:760px) {
+      .shell { width: min(100% - 24px, 1060px); }
+      header { padding-top: 22px; }
+      .brand img { width: 155px; }
+      .head-inner { justify-content: center; }
+      nav { justify-content: center; }
+      nav a { font-size: .9rem; padding: 8px 10px; }
+      main { padding-top: 18px; }
+      .hero-inner, .content-inner { padding: 34px 24px 30px; }
+      h1 { font-size: clamp(2rem,9vw,3rem); }
+      .mission, .activities, .facts { grid-template-columns: 1fr; gap: 14px; margin-top: 24px; }
+      .panel { padding: 22px; }
+      .partners { margin-top: 22px; padding: 20px 12px; }
+    }
+  
+    .activity-tag {display:inline-block; padding: 3px 8px; border-radius: 6px; background: #fff0f1; font-size: .79rem; color: var(--red-dark); font-weight: 700; margin-bottom: 8px;}
+    .details {margin-top: 24px; padding: 20px 24px; border: 1px solid var(--line); border-radius: 14px; background: #fff;}
+    .details h2 {margin-top: 0;}
+    .details p:last-child {margin-bottom: 0;}
+    .section-note {font-size: .94rem; color: #555d68;}
+    nav a:focus-visible {outline: 2px solid var(--red-dark); outline-offset: 3px;}
+    @media (max-width:760px) {.details {padding: 20px;}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header>
+    <div class="shell head-inner">
+      <a class="brand" href="index.html" aria-label="Bondy-Up — accueil">
+        <img src="logo-bondy-up.png" alt="Bondy-Up">
+      </a>
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="association.html" aria-current="page">L’association</a>
+        <a href="activites.html">Nos activités</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu">
+    <div class="shell">
+      <article class="content-card" aria-labelledby="titre-principal">
+        <div class="accent"></div>
+        <div class="content-inner">
+          <div class="eyebrow">Identité, mission et coordonnées</div>
+          <h1 id="titre-principal">L’association</h1>
+          <p class="lead"><strong>Pour un Droit à l’Emploi à Bondy</strong> est une
+            association régie par la loi du 1er juillet 1901, connue publiquement sous
+            le nom <strong>Bondy-Up</strong>.</p>
+
+          <h2>Notre raison d’être</h2>
+          <p>L’association agit pour lutter contre le chômage de longue durée
+            et permettre à des personnes durablement privées d’emploi de retrouver
+            une place dans l’activité professionnelle. Elle contribue au développement
+            d’activités utiles, répondant à des besoins qui ne sont pas suffisamment
+            couverts sur le territoire.</p>
+          <p>Cette démarche s’inscrit dans l’expérimentation
+            <strong>Territoires zéro chômeur de longue durée</strong>, en mobilisant
+            les habitants, les acteurs économiques, les associations et les partenaires
+            institutionnels.</p>
+
+          <h2>Nos objectifs</h2>
+          <ul class="list">
+            <li>Contribuer à la lutte contre le chômage de longue durée à Bondy.</li>
+            <li>Favoriser la création d’emplois supplémentaires en CDI pour les personnes concernées.</li>
+            <li>Développer des activités répondant à des besoins locaux non satisfaits.</li>
+            <li>Favoriser les coopérations et les services utiles aux habitants et structures du territoire.</li>
+          </ul>
+
+          <h2>Identification officielle</h2>
+          <dl class="facts">
+            <div class="fact"><dt>Dénomination légale</dt><dd>POUR UN DROIT À L’EMPLOI À BONDY</dd></div>
+            <div class="fact"><dt>Nom d’usage</dt><dd>Bondy-Up</dd></div>
+            <div class="fact"><dt>Statut</dt><dd>Association loi 1901</dd></div>
+            <div class="fact"><dt>Répertoire national des associations (RNA)</dt><dd>W931027768</dd></div>
+            <div class="fact"><dt>SIRET</dt><dd>92406072600016</dd></div>
+            <div class="fact"><dt>Date de déclaration</dt><dd>28 juillet 2023</dd></div>
+            <div class="fact"><dt>Siège social</dt><dd>6 square du 8 Mai 1945<br>93140 Bondy, France</dd></div>
+            <div class="fact"><dt>Site Internet officiel</dt><dd><a href="https://bondy-up.fr/">bondy-up.fr</a></dd></div>
+          </dl>
+
+          <div class="details">
+            <h2>Nous contacter</h2>
+            <p>Pour joindre la coordination de l’association :
+              <a href="mailto:ebebondy.coordination@gmail.com">ebebondy.coordination@gmail.com</a>.</p>
+            <p class="section-note">Ce site est le site institutionnel de l’association
+              Pour un Droit à l’Emploi à Bondy. Le nom Bondy-Up désigne la même organisation.</p>
+          </div>
+          <p class="more"><a href="activites.html">Découvrir les activités de Bondy-Up</a>.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <div class="shell">
+      <strong>Bondy-Up</strong> — Association Pour un Droit à l’Emploi à Bondy<br>
+      Siège social : 6 square du 8 Mai 1945 — 93140 Bondy, France<br>
+      RNA : W931027768 — SIRET : 92406072600016<br>
+      Site Internet officiel : <a href="https://bondy-up.fr/">bondy-up.fr</a>
+    </div>
+  </footer>
+</body>
+</html>
