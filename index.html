@@ -1,17 +1,20 @@
+
 <!doctype html>
 <html lang="fr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Bondy-Up — Entreprise à But d’Emploi de Bondy</title>
-  <meta name="description" content="Bondy-Up est l’Entreprise à But d’Emploi de Bondy, créée dans le cadre de l’expérimentation Territoires zéro chômeur de longue durée.">
+  <title>Bondy-Up | Association Pour un Droit à l’Emploi à Bondy</title>
+
+  <meta name="description" content="Site officiel de l’association Pour un Droit à l’Emploi à Bondy (Bondy-Up), RNA W931027768, porteuse du projet d’Entreprise à But d’Emploi dans le cadre de Territoires zéro chômeur de longue durée.">
+
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://bondy-up.fr/">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Bondy-Up — Entreprise à But d’Emploi de Bondy">
-  <meta property="og:description" content="Créer des emplois supplémentaires en CDI et développer des activités utiles au territoire de Bondy.">
+  <meta property="og:title" content="Bondy-Up | Association Pour un Droit à l’Emploi à Bondy">
+  <meta property="og:description" content="Site officiel de Bondy-Up, association engagée dans la lutte contre le chômage de longue durée et porteuse d’un projet d’Entreprise à But d’Emploi à Bondy.">
   <meta property="og:url" content="https://bondy-up.fr/">
 
   <style>
@@ -25,30 +28,54 @@
       --soft: #f7f8fa;
     }
 
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       margin: 0;
       color: var(--ink);
       background:
-        radial-gradient(circle at top right, rgba(215,25,32,.06), transparent 34rem),
-        linear-gradient(180deg, #ffffff 0%, #fbfbfc 100%);
+        radial-gradient(
+          circle at top right,
+          rgba(215,25,32,.06),
+          transparent 34rem
+        ),
+        linear-gradient(
+          180deg,
+          #ffffff 0%,
+          #fbfbfc 100%
+        );
       font-family: Arial, Helvetica, sans-serif;
       line-height: 1.6;
     }
 
-    a { color: var(--red-dark); text-underline-offset: 3px; }
-    a:hover { color: var(--red); }
+    a {
+      color: var(--red-dark);
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--red);
+    }
 
     .shell {
       width: min(1060px, calc(100% - 40px));
       margin: 0 auto;
     }
 
-    header { padding: 34px 0 12px; }
+    header {
+      padding: 34px 0 12px;
+    }
 
-    .brand { display: flex; align-items: center; }
+    .brand {
+      display: flex;
+      align-items: center;
+    }
 
     .brand img {
       width: 190px;
@@ -57,22 +84,30 @@
       display: block;
     }
 
-    main { padding: 26px 0 54px; }
+    main {
+      padding: 26px 0 54px;
+    }
 
     .hero {
       background: rgba(255,255,255,.94);
       border: 1px solid var(--line);
       border-radius: 22px;
       overflow: hidden;
-      box-shadow: 0 18px 55px rgba(30, 38, 55, .08);
+      box-shadow: 0 18px 55px rgba(30,38,55,.08);
     }
 
     .accent {
       height: 7px;
-      background: linear-gradient(90deg, var(--burgundy), var(--red));
+      background: linear-gradient(
+        90deg,
+        var(--burgundy),
+        var(--red)
+      );
     }
 
-    .hero-inner { padding: 54px 58px 48px; }
+    .hero-inner {
+      padding: 54px 58px 48px;
+    }
 
     .eyebrow {
       display: inline-block;
@@ -120,7 +155,9 @@
       color: var(--red-dark);
     }
 
-    .panel p { margin: 0; }
+    .panel p {
+      margin: 0;
+    }
 
     .status {
       margin-top: 32px;
@@ -176,14 +213,31 @@
       text-align: center;
     }
 
-    footer strong { color: #4c525b; }
+    footer strong {
+      color: #4c525b;
+    }
 
     @media (max-width: 760px) {
-      .shell { width: min(100% - 24px, 1060px); }
-      header { padding-top: 22px; }
-      .brand img { width: 165px; }
-      main { padding-top: 18px; }
-      .hero-inner { padding: 34px 24px 30px; }
+
+      .shell {
+        width: min(100% - 24px, 1060px);
+      }
+
+      header {
+        padding-top: 22px;
+      }
+
+      .brand img {
+        width: 165px;
+      }
+
+      main {
+        padding-top: 18px;
+      }
+
+      .hero-inner {
+        padding: 34px 24px 30px;
+      }
 
       h1 {
         font-size: clamp(2rem, 10vw, 3rem);
@@ -196,7 +250,9 @@
         margin-top: 30px;
       }
 
-      .panel { padding: 22px; }
+      .panel {
+        padding: 22px;
+      }
 
       .partners {
         margin-top: 22px;
@@ -207,77 +263,156 @@
 </head>
 
 <body>
+
+  <!-- EN-TÊTE : LOGO BONDY-UP -->
   <header>
     <div class="shell brand">
-      <img src="logo-bondy-up.png" alt="Bondy-Up">
+      <img
+        src="logo-bondy-up.png"
+        alt="Bondy-Up, association Pour un Droit à l’Emploi à Bondy"
+      >
     </div>
   </header>
 
   <main>
     <div class="shell">
+
+      <!-- PRÉSENTATION PRINCIPALE -->
       <section class="hero" aria-labelledby="titre-principal">
+
         <div class="accent"></div>
 
         <div class="hero-inner">
-          <div class="eyebrow">Entreprise à But d’Emploi de Bondy</div>
 
-          <!-- MODIFIABLE : TITRE PRINCIPAL -->
-          <h1 id="titre-principal">Un emploi pour chacun, des activités utiles pour le territoire.</h1>
+          <div class="eyebrow">
+            Projet d’Entreprise à But d’Emploi de Bondy
+          </div>
 
-          <!-- MODIFIABLE : INTRODUCTION -->
+          <!-- TITRE PRINCIPAL -->
+          <h1 id="titre-principal">
+            Un emploi pour chacun, des activités utiles
+            pour le territoire.
+          </h1>
+
+          <!-- INTRODUCTION -->
           <p class="lead">
-            Bondy-Up est l’Entreprise à But d’Emploi créée dans le cadre de
-            l’expérimentation <strong>Territoires zéro chômeur de longue durée</strong>
-            à Bondy.
+            <strong>Bondy-Up</strong> est le projet
+            d’Entreprise à But d’Emploi porté par
+            l’association
+            <strong>Pour un Droit à l’Emploi à Bondy</strong>,
+            dans le cadre de l’expérimentation
+            <strong>
+              Territoires zéro chômeur de longue durée
+            </strong>.
           </p>
 
+          <!-- MISSION ET TERRITOIRE -->
           <div class="mission">
+
             <article class="panel">
+
               <h2>Notre mission</h2>
-              <!-- MODIFIABLE : TEXTE MISSION -->
+
               <p>
-                Portée par l’association <strong>Pour un Droit à l’Emploi à Bondy</strong>,
-                Bondy-Up a pour mission de créer localement des emplois supplémentaires
-                en CDI accessibles aux personnes durablement privées d’emploi.
+                L’association
+                <strong>Pour un Droit à l’Emploi à Bondy</strong>
+                agit pour lutter contre le chômage de longue
+                durée et favoriser l’insertion sociale et
+                professionnelle des habitants de Bondy.
+
+                Le projet Bondy-Up vise à créer localement
+                des emplois supplémentaires en CDI,
+                accessibles aux personnes durablement
+                privées d’emploi.
               </p>
+
             </article>
 
             <article class="panel">
+
               <h2>Notre territoire</h2>
-              <!-- MODIFIABLE : TEXTE TERRITOIRE -->
+
               <p>
-                Bondy-Up développe des activités utiles répondant aux besoins non
-                satisfaits du territoire, avec une action ancrée dans les quartiers de
-                <strong>la Noue-Caillet et de Terre-Saint-Blaise</strong>.
+                Bondy-Up développe des activités utiles
+                répondant aux besoins non satisfaits du
+                territoire, avec une action ancrée dans
+                les quartiers de
+                <strong>
+                  la Noue-Caillet et de Terre-Saint-Blaise
+                </strong>.
               </p>
+
             </article>
+
           </div>
 
+          <!-- IDENTIFICATION OFFICIELLE -->
           <div class="status">
-            <strong>Site en construction</strong>
-            Cette page présente Bondy-Up pendant la préparation de son site officiel.
+
+            <strong>
+              Site officiel de l’association Bondy-Up
+            </strong>
+
+            Bondy-Up est le nom d’usage de l’association
+            <strong>« Pour un Droit à l’Emploi à Bondy »</strong>,
+            association régie par la loi du 1er juillet 1901,
+            enregistrée au Répertoire national des associations
+            sous le numéro <strong>RNA W931027768</strong>.
+
+            Le domaine <strong>bondy-up.fr</strong>
+            est le site Internet officiel de l’association.
+
           </div>
 
+          <!-- INFORMATIONS COMPLÉMENTAIRES -->
           <p class="more">
-            Pour en savoir plus sur Territoires zéro chômeur de longue durée à Bondy :
-            <a href="https://www.tz-bondy.com/" rel="noopener">www.tz-bondy.com</a>
+            Pour en savoir plus sur l’expérimentation
+            Territoires zéro chômeur de longue durée à Bondy :
+            <a
+              href="https://www.tz-bondy.com/"
+              rel="noopener"
+            >
+              www.tz-bondy.com
+            </a>
           </p>
+
         </div>
       </section>
 
+      <!-- PARTENAIRES -->
       <section class="partners" aria-label="Partenaires">
-        <p class="partners-title">Avec le soutien de nos partenaires</p>
-        <img src="partenaires-bondy-up.png"
-             alt="Partenaires de Bondy-Up : Territoires zéro chômeur de longue durée, Expérimentation territoriale contre le chômage de longue durée, Ville de Bondy, Est Ensemble Grand Paris et Département de la Seine-Saint-Denis">
+
+        <p class="partners-title">
+          Avec le soutien de nos partenaires
+        </p>
+
+        <img
+          src="partenaires-bondy-up.png"
+          alt="Partenaires de Bondy-Up : Territoires zéro chômeur de longue durée, Expérimentation territoriale contre le chômage de longue durée, Ville de Bondy, Est Ensemble Grand Paris et Département de la Seine-Saint-Denis"
+        >
+
       </section>
+
     </div>
   </main>
 
+  <!-- IDENTIFICATION LÉGALE DE L'ASSOCIATION -->
   <footer>
     <div class="shell">
-      <strong>Bondy-Up</strong> — Association Pour un Droit à l’Emploi à Bondy<br>
+
+      <strong>Bondy-Up</strong>
+      — Association Pour un Droit à l’Emploi à Bondy
+      <br>
+
+      Siège social :
       6 Square du 8 Mai 1945 — 93140 Bondy
+      <br>
+
+      RNA : W931027768
+      — SIRET : 92406072600016
+
     </div>
   </footer>
+
 </body>
 </html>
